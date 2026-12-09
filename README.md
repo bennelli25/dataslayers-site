@@ -45,6 +45,20 @@ and for search-engine verification).
 HTTPS is on (certificate issued 2026-11-16, renewed by GitHub). If a certificate ever stops being issued, remove
 the custom domain in repository Settings > Pages and add `dataslayers.com` back: that makes GitHub request a new one.
 
+## Search engines
+
+Registered 2026-12-08, under the same accounts as acemotion.app:
+
+- **Google Search Console**: domain property `dataslayers.com`, verified automatically through GoDaddy's DNS
+  (a `TXT` record: keep it). Sitemap submitted; home page sent for re-indexing.
+- **Bing Webmaster Tools**: site `https://dataslayers.com/`, verified by the `msvalidate.01` meta tag in
+  `index.html` (keep it). Sitemap submitted.
+- **IndexNow** (Bing, Yandex and others): after a content change, notify them with
+
+  ```
+  curl -X POST https://api.indexnow.org/indexnow -H "Content-Type: application/json" -d "{\"host\":\"dataslayers.com\",\"key\":\"c13ca0ebda1225a0020c7b61bdb24db6\",\"urlList\":[\"https://dataslayers.com/\"]}"
+  ```
+
 ## What the page shows (Dec 2026)
 
 - **AceMotion** card: description, the 15 sports, prices and features come from https://acemotion.app/llms.txt
